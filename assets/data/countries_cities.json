@@ -1,0 +1,12 @@
+{
+  "Belgium": ["Brussels", "Antwerp", "Ghent", "Charleroi", "Liège"],
+  "France": ["Paris", "Marseille", "Lyon", "Toulouse", "Nice", "Nantes", "Strasbourg", "Lille", "Bordeaux", "Rennes"],
+  "Germany": ["Berlin", "Hamburg", "Munich", "Cologne", "Frankfurt"],
+  "Netherlands": ["Amsterdam", "Rotterdam", "The Hague", "Utrecht", "Eindhoven"],
+  "Russia": ["Moscow", "Saint Petersburg", "Novosibirsk", "Yekaterinburg"],
+  "Spain": ["Madrid", "Barcelona", "Valencia", "Seville", "Zaragoza"],
+  "Italy": ["Rome", "Milan", "Naples", "Turin", "Palermo"],
+  "United Kingdom": ["London", "Birmingham", "Manchester", "Leeds", "Glasgow"],
+  "Turkey": ["Istanbul", "Ankara", "Izmir", "Bursa", "Antalya"],
+  "United States": ["New York", "Los Angeles", "Chicago", "Houston", "Phoenix"]
+}
